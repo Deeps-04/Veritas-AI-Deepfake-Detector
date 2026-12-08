@@ -1,0 +1,11 @@
+flask
+transformers
+sentence-transformers
+huggingface_hub
+torch
+torchvision
+timm
+opencv-python
+numpy
+pillow
+werkzeug
